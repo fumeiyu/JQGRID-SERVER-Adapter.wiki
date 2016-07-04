@@ -24,7 +24,11 @@ JQGRID 服务器端使用方式
                     }
                     else
                         FailResut("操作失败");
+
    void userbeforeAdd(UserList u) {
+
             u.Password = "111111";
+
             u.CreateDate = DateTime.Now;u.ModifyDate = DateTime.Now;
+
         }
